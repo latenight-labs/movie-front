@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import '@/styles/main.css'
+import '@/styles/colors.css'
 import { RouterView } from 'vue-router';
+
 
 </script>
 
