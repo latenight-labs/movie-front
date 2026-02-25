@@ -6,7 +6,15 @@ import { RouterView } from 'vue-router';
 
 
 <template>
-    <RouterView />
+    <section id="default-layout">
+        <RouterView />
+    </section>
 </template>
 
-<style scoped></style>
+<style scoped>
+#default-layout {
+    width: 100%;
+    height: 100vh;
+    background-color: var(--color-bg-main);
+}
+</style>

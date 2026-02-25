@@ -3,11 +3,14 @@
   --color-bg-main: #0b1026;
   --color-bg-elevated: #151c3b;
   --color-bg-soft: #1c2447;
-
+  --color-navbar-bg-primary: #111424;
   /* Brand */
   --color-primary: #ff4fa3;
   --color-primary-dark: #e63c8d;
-  --color-accent-yellow: #ffd400;
+  --color-secondary: #ffd400;
+
+  /* Shadows*/
+  --color-shadow-primary: #ff4fa3;
 
   /* UI */
   --color-star: #ffc83d;
@@ -19,6 +22,8 @@
   --color-text-muted: #8a93c4;
 
   /* Borders */
-  --color-border: #2a3566;
-  --color-border-soft: #202a55;
+  --color-primary-border: #ffd400;
+  --color-primary-border-soft: #ffc83d;
+  --color-secondary-border: #2a3566;
+  --color-secondary-border-soft: #202a55;
 }

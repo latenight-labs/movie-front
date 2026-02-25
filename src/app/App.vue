@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import '@/styles/main.css'
-import '@/styles/colors.css'
+import '@/styles/designTokens.css'
 import { RouterView } from 'vue-router';
+import BasePageHeader from '@/shared/components/Headers/BasePageHeader.vue';
 
 
 </script>
 
 <template>
-  <h1>You did it!</h1>
+  <BasePageHeader />
 
   <RouterView />
 </template>
